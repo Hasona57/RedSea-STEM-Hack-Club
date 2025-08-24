@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Our Club - RedSea STEM Hack Club</title>
+    <meta name="description" content="Join RedSea STEM Hack Club and start your journey into the world of technology!">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <img src="assets/icon-rounded.svg" alt="RedSea STEM Hack Club" class="loading-logo-img">
+                <img src="assets/flag-standalone-wtransparent.svg" alt="Hack Club Flag" class="loading-flag">
+            </div>
+            <div class="loading-spinner">
+                <div class="spinner"></div>
+            </div>
+            <p class="loading-text">Preparing signup form...</p>
+        </div>
+    </div>
+
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/icon-rounded.svg" alt="RedSea STEM Hack Club Logo" class="logo">
+                <span class="logo-text">RedSea STEM Hack Club</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="index.html#hackathons-competitions" class="nav-link">Events</a></li>
+                <li><a href="https://daydream.hackclub.com/Red-Sea" class="nav-link external" target="_blank">Daydream </a></li>
+                <li><a href="signup.html" class="nav-link active">Join Now</a></li>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="https://hackclub.com" class="nav-link external" target="_blank">Hack Club </a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <img src="assets/flag-standalone-wtransparent.svg" alt="Hack Club Flag" class="page-header-flag">
+                <div class="page-header-text">
+                    <h1>Ready to Join the Adventure? </h1>
+                    <p>Fill out the form below and become a member of our amazing tech family!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="signup-section">
+        <div class="container">
+            <div class="signup-container">
+                <div class="signup-info">
+                    <h2>Why Join RedSea STEM Hack Club? </h2>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-content">
+                            <h3>Learn Real Skills</h3>
+                            <p>Web development, robotics, 3D design, and soft skills that'll help you in any career!</p>
+                        </div>
+                    </div>
+
+                    <div class="benefit-item">
+                        <div class="benefit-content">
+                            <h3>Amazing Community</h3>
+                            <p>Meet like-minded students who share your passion for technology and innovation.</p>
+                        </div>
+                    </div>
+
+                    <div class="benefit-item">
+                        <div class="benefit-content">
+                            <h3>Build Cool Projects</h3>
+                            <p>Work on real projects that solve real problems - not just homework assignments!</p>
+                        </div>
+                    </div>
+
+                    <div class="benefit-item">
+                        <div class="benefit-content">
+                            <h3>Recognition & Opportunities</h3>
+                            <p>Showcase your work, compete in hackathons, and build your reputation in tech!</p>
+                        </div>
+                    </div>
+
+                    <div class="meeting-reminder">
+                        <h3> Remember:</h3>
+                        <p><strong>We meet every Monday</strong> at RedSea STEM High School, plus online sessions during holidays!</p>
+                    </div>
+                </div>
+
+                <div class="signup-form-container glass-card">
+                    <form id="signupForm" class="signup-form">
+                        <h2 class="gradient-text">Join Our Club! </h2>
+                        <p class="form-subtitle">All fields are required - we want to get to know you!</p>
+
+                        <div class="form-group">
+                            <label for="fullName">
+
+                                Full Name
+                            </label>
+                            <input type="text" id="fullName" name="fullName" required 
+                                   placeholder="Your awesome name here" class="modern-input">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">
+
+                                Email Address
+                            </label>
+                            <input type="email" id="email" name="email" required 
+                                   placeholder="your.email@example.com" class="modern-input">
+                            <small class="form-help">We'll send you meeting updates and cool project ideas!</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">
+
+                                Phone Number
+                            </label>
+                            <input type="tel" id="phone" name="phone" required 
+                                   placeholder="+20 XXX XXX XXXX" class="modern-input">
+                            <small class="form-help">For WhatsApp group invites and emergency updates</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="grade">
+
+                                Current Grade
+                            </label>
+                            <select id="grade" name="grade" required class="modern-input">
+                                <option value="">Select your grade</option>
+                                <option value="Grade 9">Grade 9</option>
+                                <option value="Grade 10">Grade 10</option>
+                                <option value="Grade 11">Grade 11</option>
+                                <option value="Grade 12">Grade 12</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="membershipType">
+
+                                Membership Type
+                            </label>
+                            <select id="membershipType" name="membershipType" required class="modern-input">
+                                <option value="">Choose your path</option>
+                                <option value="Member">Club Member (Regular participation)</option>
+                                <option value="High Board Member">High Board Member (Leadership role)</option>
+                            </select>
+                            <small class="form-help"> High Board Members will be instantly redirected to our specialized Google Form - no need to fill this form!</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="experience">
+
+                                Programming Experience
+                            </label>
+                            <select id="experience" name="experience" required class="modern-input">
+                                <option value="">How much do you know?</option>
+                                <option value="Complete Beginner">Complete Beginner (What's a variable?)</option>
+                                <option value="Some Basics">Some Basics (I've tried HTML/CSS)</option>
+                                <option value="Intermediate">Intermediate (I can build simple projects)</option>
+                                <option value="Advanced">Advanced (I'm already building cool stuff!)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="interests">
+
+                                What interests you most?
+                            </label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="interests" value="Web Development">
+                                    <span class="checkmark"></span>
+                                    Web Development 
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="interests" value="Robotics">
+                                    <span class="checkmark"></span>
+                                    Robotics 
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="interests" value="3D Design">
+                                    <span class="checkmark"></span>
+                                    3D Design 
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="interests" value="App Development">
+                                    <span class="checkmark"></span>
+                                    App Development 
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="interests" value="Game Development">
+                                    <span class="checkmark"></span>
+                                    Game Development 
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="interests" value="AI/Machine Learning">
+                                    <span class="checkmark"></span>
+                                    AI/Machine Learning 🧠
+                                </label>
+                            </div>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label class="form-label-special">
+
+                                Daydream Game Jam Training
+                            </label>
+                            <div class="daydream-info">
+                                <p> <strong>Daydream</strong> is an upcoming game development jam! Want our club to train you before the event?</p>
+                                <div class="checkbox-single">
+                                    <label class="checkbox-item daydream-checkbox">
+                                        <input type="checkbox" name="daydreamTraining" value="yes">
+                                        <span class="checkmark"></span>
+                                        <span>Yes! I want game development training from the club before Daydream</span>
+                                    </label>
+                                </div>
+                                <small class="form-help">
+    
+                                    Checking this will automatically register you for both Daydream AND the club for comprehensive game development training!
+                                </small>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="motivation">
+
+                                Why do you want to join our club?
+                            </label>
+                            <textarea id="motivation" name="motivation" rows="3" 
+                                      placeholder="What excites you about technology? Any specific goals or just curious to learn? Be honest - we love all kinds of motivation!" class="modern-input"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="commitment">
+
+                                Meeting Availability
+                            </label>
+                            <select id="availability" name="availability" required class="modern-input">
+                                <option value="">How often can you attend?</option>
+                                <option value="Every Monday">Every Monday (ideal!)</option>
+                                <option value="Most Mondays">Most Mondays (great!)</option>
+                                <option value="Some Mondays">Some Mondays (still good!)</option>
+                                <option value="Rarely but interested">Rarely but very interested</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contribute">
+
+                                How would you like to contribute?
+                            </label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="contribute" value="Learn and participate">
+                                    <span class="checkmark"></span>
+                                    Learn and participate actively 
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="contribute" value="Help with events">
+                                    <span class="checkmark"></span>
+                                    Help organize events and activities 
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="contribute" value="Share knowledge">
+                                    <span class="checkmark"></span>
+                                    Share knowledge I already have 
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="contribute" value="Project collaboration">
+                                    <span class="checkmark"></span>
+                                    Collaborate on club projects 
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="howHeard">
+
+                                How did you hear about us?
+                            </label>
+                            <select id="howHeard" name="howHeard" required class="modern-input">
+                                <option value="">Select one</option>
+                                <option value="Friend Recommendation">A friend told me</option>
+                                <option value="Teacher Recommendation">Teacher recommended</option>
+                                <option value="School Announcement">School announcement</option>
+                                <option value="Social Media">Social media</option>
+                                <option value="Hack Club Website">Hack Club website</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group checkbox-single">
+                            <label class="checkbox-item">
+                                <input type="checkbox" id="commitment" name="commitment" required>
+                                <span class="checkmark"></span>
+                                I understand that this club requires active participation and I'm committed to attending meetings and contributing to projects. I'm ready to learn, have fun, and help build an awesome tech community! 
+                            </label>
+                        </div>
+
+                        <div class="form-group checkbox-single">
+                            <label class="checkbox-item">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <span class="checkmark"></span>
+                                Send me weekly newsletters with coding tips, project ideas, and tech industry news! 📧
+                            </label>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <span class="btn-text">Join RedSea STEM Hack Club! </span>
+                            <span class="btn-loading" style="display: none;">
+ Submitting...
+                            </span>
+                        </button>
+
+                        <p class="form-footer">
+                            Have questions? Contact our leaders through the school or check our 
+                            <a href="about.html">About page</a> for more info!
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2> Welcome to the Club!</h2>
+            </div>
+            <div class="modal-body">
+                <p>Awesome! Your application has been submitted successfully.</p>
+                <p>Here's what happens next:</p>
+                <ul>
+                    <li> You'll receive a confirmation email shortly</li>
+                    <li> We'll add you to our WhatsApp group</li>
+                    <li> You'll get meeting reminders and updates</li>
+                    <li> Come to our next Monday meeting and start building cool stuff!</li>
+                </ul>
+                <p><strong>See you at RedSea STEM High School this Monday! </strong></p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" onclick="closeModal()">Awesome! </button>
+                <a href="dashboard.html" class="btn btn-secondary">Check Out the Dashboard</a>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="errorModal" class="modal">
+        <div class="modal-content error">
+            <div class="modal-header">
+                <h2>😅 Oops! Something went wrong</h2>
+            </div>
+            <div class="modal-body">
+                <p>Don't worry, it happens to the best of us! Please try again in a few moments.</p>
+                <p>If the problem persists, you can:</p>
+                <ul>
+                    <li> Email us directly</li>
+                    <li> Contact any of our leaders at school</li>
+                    <li> Try refreshing the page and submitting again</li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" onclick="closeErrorModal()">Try Again</button>
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>RedSea STEM Hack Club</h3>
+                    <p>Making tech education fun, one line of code at a time!</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="signup.html">Join Now</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="https://hackclub.com" target="_blank">Hack Club</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <p>Follow our journey and stay updated with all the cool stuff we're building!</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 RedSea STEM Hack Club. Built with love and lots of coffee!</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Dashboard - RedSea STEM Hack Club</title>
+    <meta name="description" content="Stay updated with RedSea STEM Hack Club activities, projects, and announcements!">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <img src="assets/icon-rounded.svg" alt="RedSea STEM Hack Club" class="loading-logo-img">
+                <img src="assets/flag-standalone-wtransparent.svg" alt="Hack Club Flag" class="loading-flag">
+            </div>
+            <div class="loading-spinner">
+                <div class="spinner"></div>
+            </div>
+            <p class="loading-text">Loading dashboard...</p>
+        </div>
+    </div>
+
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/icon-rounded.svg" alt="RedSea STEM Hack Club Logo" class="logo">
+                <span class="logo-text">RedSea STEM Hack Club</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="index.html#hackathons-competitions" class="nav-link">Events</a></li>
+                <li><a href="https://daydream.hackclub.com/Red-Sea" class="nav-link external" target="_blank">Daydream </a></li>
+                <li><a href="signup.html" class="nav-link">Join Now</a></li>
+                <li><a href="dashboard.html" class="nav-link active">Dashboard</a></li>
+                <li><a href="https://hackclub.com" class="nav-link external" target="_blank">Hack Club </a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Club Dashboard </h1>
+            <p>Stay in the loop with everything happening in our amazing tech community!</p>
+        </div>
+    </section>
+
+
+    <section class="dashboard-stats">
+        <div class="container">
+
+            <div id="dashboard-status" class="dashboard-status info">
+
+                <span>Loading dashboard data...</span>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card" data-stat="member-count">
+                    <div class="stat-content">
+                        <h3>Members Joined</h3>
+                        <div class="stat-number">0</div>
+                        <p>Building our community!</p>
+                        <div class="loading-indicator" style="display: none;">
+
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="stat-card" data-stat="active-projects">
+                    <div class="stat-content">
+                        <h3>Active Projects</h3>
+                        <div class="stat-number">3</div>
+                        <p>Currently in development</p>
+                        <div class="loading-indicator" style="display: none;">
+
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-content">
+                        <h3>Leaders Ready</h3>
+                        <div class="stat-number">6</div>
+                        <p>Experienced team to guide you</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-content">
+                        <h3>Skills to Learn</h3>
+                        <div class="stat-number">10+</div>
+                        <p>From web dev to robotics</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-content">
+                        <h3>Weekly Meetings</h3>
+                        <div class="stat-number">1</div>
+                        <p>Every Monday after school</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="next-meeting">
+        <div class="container">
+            <div class="meeting-card featured">
+                <div class="meeting-header">
+                    <h2> Next Meeting</h2>
+                    <div class="meeting-status live">Live Soon</div>
+                </div>
+                
+                <div class="meeting-details">
+                    <div class="meeting-info">
+                        <div class="info-item">
+
+                            <div>
+                                <strong>First Meeting</strong>
+                                <span>Coming Soon in September!</span>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+
+                            <div>
+                                <strong>3:30 PM - 5:30 PM</strong>
+                                <span>After school hours</span>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+
+                            <div>
+                                <strong>Computer Lab</strong>
+                                <span>RedSea STEM High School</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="meeting-agenda">
+                        <h3>What's planned for our launch?</h3>
+                        <ul>
+                            <li> Welcome & introductions - Get to know everyone!</li>
+                            <li> Club goals and vision - What we want to achieve together</li>
+                            <li> Skill assessment - Find out what everyone's interested in learning</li>
+                            <li> Plan our first projects and activities</li>
+                            <li> Pizza and get-to-know-each-other time!</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="meeting-actions">
+                    <button class="btn btn-primary">Add to Calendar </button>
+                    <button class="btn btn-secondary">Join WhatsApp Group </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="current-projects">
+        <div class="container">
+            <h2 class="section-title">Project Ideas We're Planning </h2>
+            
+            <div class="projects-grid">
+                <div class="project-card active">
+                    <div class="project-header">
+                        <div class="project-status planning">Planning</div>
+                        <div class="project-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 10%"></div>
+                            </div>
+                            <span>Planning</span>
+                        </div>
+                    </div>
+                    
+                    <h3>Club Website </h3>
+                    <p>Our first project - building this very website! A great way for new members to learn HTML, CSS, and JavaScript while creating something useful for our club.</p>
+                    
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                    
+                    <div class="project-team">
+                        <strong>Team:</strong> All members welcome to contribute!
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-status planning">Ideas</div>
+                        <div class="project-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 5%"></div>
+                            </div>
+                            <span>Brainstorming</span>
+                        </div>
+                    </div>
+                    
+                    <h3>Simple Arduino Projects </h3>
+                    <p>Start with LED patterns, temperature sensors, and basic robotics. Perfect for learning electronics and programming fundamentals.</p>
+                    
+                    <div class="project-tech">
+                        <span class="tech-tag">Arduino</span>
+                        <span class="tech-tag">C++</span>
+                        <span class="tech-tag">Electronics</span>
+                    </div>
+                    
+                    <div class="project-team">
+                        <strong>Team:</strong> To be formed based on interest
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-status planning">Future</div>
+                        <div class="project-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <span>Ideas</span>
+                        </div>
+                    </div>
+                    
+                    <h3>Mobile App for Students </h3>
+                    <p>Once we learn the basics, we'll tackle bigger projects like mobile apps to help RedSea STEM students with school life!</p>
+                    
+                    <div class="project-tech">
+                        <span class="tech-tag">To be decided</span>
+                        <span class="tech-tag">Based on skills</span>
+                    </div>
+                    
+                    <div class="project-team">
+                        <strong>Team:</strong> Advanced members in the future
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="achievements">
+        <div class="container">
+            <h2 class="section-title">Our Goals & Vision </h2>
+            
+            <div class="achievements-timeline">
+                <div class="achievement-item">
+                    <div class="achievement-date">
+                        <span class="month">Sept</span>
+                        <span class="day">2025</span>
+                    </div>
+                    <div class="achievement-content">
+                        <h3> Launch RedSea STEM Hack Club!</h3>
+                        <p>Start our journey with an amazing group of students passionate about technology, coding, and building cool stuff together!</p>
+                        <div class="achievement-meta">
+                            <span class="prize">Goal: Build a strong foundation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="achievement-item">
+                    <div class="achievement-date">
+                        <span class="month">Oct</span>
+                        <span class="day">2025</span>
+                    </div>
+                    <div class="achievement-content">
+                        <h3> Complete Our First Projects!</h3>
+                        <p>Help every member build their first website, create simple Arduino projects, and learn the fundamentals of programming.</p>
+                        <div class="achievement-meta">
+                            <span class="tech">Target: Everyone builds something!</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="achievement-item">
+                    <div class="achievement-date">
+                        <span class="month">Dec</span>
+                        <span class="day">2025</span>
+                    </div>
+                    <div class="achievement-content">
+                        <h3> Participate in Our First Competition!</h3>
+                        <p>Enter a local or online hackathon as a team. Win or lose, the experience and learning will be incredible!</p>
+                        <div class="achievement-meta">
+                            <span class="scholarship">Focus: Learning & Experience</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="achievement-item">
+                    <div class="achievement-date">
+                        <span class="month">2025</span>
+                        <span class="day">Future</span>
+                    </div>
+                    <div class="achievement-content">
+                        <h3> Build Something That Matters!</h3>
+                        <p>Create projects that solve real problems for our school or community. Make a positive impact through technology!</p>
+                        <div class="achievement-meta">
+                            <span class="tech">Vision: Technology for good</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section class="member-spotlight">
+        <div class="container">
+            <h2 class="section-title">Why Start With Us? </h2>
+            
+            <div class="spotlight-card">
+                <div class="spotlight-header">
+                    <div class="member-info">
+                        <h3>RedSea STEM Hack Club</h3>
+                        <p class="member-role">Starting Fresh, Aiming High</p>
+                        <p class="member-grade">September 2025</p>
+                    </div>
+                </div>
+                
+                <div class="spotlight-content">
+                    <h4> "Be Part of Something From the Beginning"</h4>
+                    <p>"We're just starting out, which means YOU get to shape what this club becomes! Be a founding member, help us decide what projects to build, and grow your skills alongside amazing teammates."</p>
+                    
+                    <div class="member-achievements">
+                        <h5>What you'll get:</h5>
+                        <ul>
+                            <li> Personal attention from experienced leaders</li>
+                            <li> Hands-on learning with real projects</li>
+                            <li> Close-knit community of tech enthusiasts</li>
+                            <li> Chance to influence our club's direction</li>
+                        </ul>
+                    </div>
+                    
+                    <blockquote>
+                        "Every expert was once a beginner. Every pro was once an amateur. Every icon was once an unknown. Join us and let's grow together!"
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section class="quick-actions">
+        <div class="container">
+            <h2 class="section-title">Quick Actions </h2>
+            <div class="actions-grid">
+                <div class="action-card">
+                    <div class="action-content">
+                        <h3>Join the Club</h3>
+                        <p>Ready to start your tech journey?</p>
+                        <a href="signup.html" class="btn btn-primary btn-sm">Sign Up Now</a>
+                    </div>
+                </div>
+                
+                <div class="action-card">
+                    <div class="action-content">
+                        <h3>Daydream Game Jam</h3>
+                        <p>Join the game development competition</p>
+                        <a href="https://daydream.hackclub.com/Red-Sea" target="_blank" class="btn btn-secondary btn-sm">Join Event</a>
+                    </div>
+                </div>
+                
+                <div class="action-card">
+                    <div class="action-content">
+                        <h3>Learn More</h3>
+                        <p>Discover what we're all about</p>
+                        <a href="about.html" class="btn btn-secondary btn-sm">About Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="recent-members">
+        <div class="container">
+            <h2 class="section-title">Recent Members </h2>
+            <div id="recent-members-list" class="members-list">
+                <div class="no-members-yet">
+
+                    <h3>Be Our First Member!</h3>
+                    <p>You have the incredible opportunity to be a founding member of the RedSea STEM Hack Club! Join us and help shape the future of tech education in our community. Your journey starts here!</p>
+                    <a href="signup.html" class="btn btn-primary">Join the Club</a>
+                </div>
+            </div>
+            <div id="last-update" class="last-update">
+                Last updated: --:--
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>RedSea STEM Hack Club</h3>
+                    <p>Making tech education fun, one line of code at a time!</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="signup.html">Join Now</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="https://hackclub.com" target="_blank">Hack Club</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <p>Follow our journey and stay updated with all the cool stuff we're building!</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 RedSea STEM Hack Club. Built with love and lots of coffee!</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
